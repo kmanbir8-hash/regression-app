@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Regression Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Interactive Regression Application</h1>
+
+  <div class="controls">
+    <button onclick="fitLinear()">Fit Linear Regression</button>
+    <button onclick="fitPolynomial()">Fit Polynomial Regression</button>
+    <label for="degree">Degree:</label>
+    <select id="degree">
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5" selected>5</option>
+    </select>
+    <button onclick="clearCanvas()">Clear</button>
+  </div>
+
+  <canvas id="regCanvas" width="700" height="500"></canvas>
+
+  <div class="info">
+    <p><strong>MSE:</strong> <span id="mse">N/A</span></p>
+    <p><strong>Equation:</strong> <span id="equation">N/A</span></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
